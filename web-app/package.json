@@ -12,7 +12,7 @@
     "local-storage-fallback": "^4.1.2",
     "lodash": "^4.17.21",
     "luxon": "^3.4.4",
-    "mds": "https://github.com/minio/mds.git#v1.0.4",
+    "mds": "https://github.com/OpenMaxIO/mds.git#v1.0.4",
     "react": "^18.3.1",
     "react-component-export-image": "^1.0.6",
     "react-copy-to-clipboard": "^5.1.0",
@@ -99,5 +99,5 @@
     "cookie": "^0.7.2"
   },
   "main": "index.js",
-  "packageManager": "yarn@4.4.0"
+  "packageManager": "yarn@4.12.0+sha512.f45ab632439a67f8bc759bf32ead036a1f413287b9042726b7cc4818b7b49e14e9423ba49b18f9e06ea4941c1ad062385b1d8760a8d5091a1a31e5f6219afca8"
 }
